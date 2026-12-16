@@ -1,0 +1,4 @@
+1. Upload all files from this archive to the root of your GitHub repository (including api, lib, public, package.json, vercel.json).
+2. Vercel: Framework Preset = Other, Root Directory = repository root, Output Directory = public. Remove custom build/install overrides if present. Redeploy.
+3. Public website works without environment variables. For admin and persistent edits/click counts, create an Upstash Redis database and add UPSTASH_REDIS_REST_URL, UPSTASH_REDIS_REST_TOKEN and ADMIN_PASSWORD (at least 12 characters) in Vercel Settings > Environment Variables. Redeploy. Open /admin.
+4. Local server.mjs and START.cmd are retained for local use only. Vercel uses api/handler.mjs.

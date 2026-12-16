@@ -1,0 +1,22 @@
+{
+  "framework": null,
+  "buildCommand": null,
+  "outputDirectory": "public",
+  "routes": [
+    {
+      "src": "/content.js",
+      "dest": "/api/handler?action=content"
+    },
+    {
+      "src": "/api/([^/]+)",
+      "dest": "/api/handler?action=$1"
+    },
+    {
+      "src": "/admin/?",
+      "dest": "/admin/index.html"
+    },
+    {
+      "handle": "filesystem"
+    }
+  ]
+}

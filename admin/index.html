@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Управление сайтом · C&C Family</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/media/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/admin/admin.css"><script defer src="/admin/panel.js"></script>
+</head><body>
+<header><strong><img src="/media/mark.svg" width="30" height="30" alt=""> C&C Family</strong><a href="/" target="_blank" rel="noopener">На сайт ↗</a><button type="button" id="logout" hidden>Выйти</button></header>
+<main>
+<form id="gate" hidden>
+<img src="/media/bird-chrome.png" width="98" height="98" alt="">
+<h1>Управление сайтом</h1>
+<p id="info"></p>
+<label>Пароль<input id="password" type="password" minlength="12" maxlength="256" autocomplete="current-password" required></label>
+<label id="repeat" hidden>Повтори пароль<input id="confirm" type="password" autocomplete="new-password"></label>
+<button class="primary" type="submit">Войти</button>
+<p id="loginStatus" role="status"></p>
+</form>
+<div id="editor" hidden>
+<aside><h2>Редактор сайта</h2><nav aria-label="Блоки страницы"></nav><select aria-label="Раздел"></select></aside>
+<div>
+<form id="content" novalidate>
+<h1 id="current"></h1><p id="guide"></p>
+<div id="fields"></div>
+<div class="actions"><span id="status" role="status"></span><button type="button" id="undo">Отменить</button><button type="button" id="preview">Предпросмотр</button><button type="submit" class="primary">Сохранить</button></div>
+</form>
+<section id="stats" hidden>
+<h1>Клики по кнопкам</h1><p>Счётчики учитывают нажатия, в том числе повторные. Оплаты здесь не отслеживаются.</p><div id="counts"></div><button id="refresh">Обновить</button>
+</section>
+</div></div></main>
+<dialog><div class="toolbar"><b>Предпросмотр</b><button id="compact">Телефон</button><button id="exit">Закрыть</button></div><iframe title="Предпросмотр сайта"></iframe></dialog>
+</body></html>
