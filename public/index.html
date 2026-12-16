@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>C&C Family — команда для вайбкодеров</title>
+  <meta name="description" content="Курс, практика и поиск клиентов для вайбкодеров в Telegram.">
+  <meta name="theme-color" content="#0f0f0f">
+  <link rel="icon" href="media/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="media/Onest.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="content.js"></script>
+  <script defer src="main.js"></script>
+  <script defer src="motion.js"></script>
+</head>
+<body id="top">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17M13 5l7 7-7 7"/></symbol>
+  <symbol id="telegram" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M21.7 4.1c.3-1.6-.9-1.9-2-1.4L2.9 9.3c-1.8.7-1.8 1.6-.4 2l4.3 1.3 10.1-6.3c.5-.3.9-.2.5.2l-8.1 7.3-.3 4.5c0 .6.3.8.8.4l2.4-2.4 4.7 3.5c1.2.7 1.9.4 2.2-1.1z"/></symbol>
+  <symbol id="headset" viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 0 1 18 0v5a4 4 0 0 1-4 4h-5"/><rect x="3" y="11" width="4.5" height="7" rx="2"/><rect x="16.5" y="11" width="4.5" height="7" rx="2"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M7 4.5v15L20 12z" fill="currentColor" stroke-linejoin="round"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+</svg>
+<a class="skip" href="#demo">К демонстрации</a>
+<header class="bar" id="bar">
+  <a class="brand" href="#top"><img src="media/mark.svg" width="30" height="30" alt=""><b data-t="brand"></b></a>
+  <nav aria-label="Разделы"></nav>
+  <div class="bar-actions">
+    <a class="help" data-url="urlSupport" data-t="support"></a>
+    <a class="btn" data-cta="Header"></a>
+    <button class="burger" aria-controls="menu" aria-expanded="false" aria-label="Меню"><i></i><i></i></button>
+  </div>
+</header>
+<nav class="mobile-menu" aria-label="Мобильное меню" id="menu" hidden></nav>
+<div class="ruler" aria-hidden="true"></div>
+<main>
+<section class="journey" aria-labelledby="headline">
+  <div class="stage">
+    <div class="world" aria-hidden="true"><div class="space"></div></div>
+    <div class="emblem" aria-hidden="true"><img src="media/bird-chrome.png" alt="" fetchpriority="high"></div>
+    <h1 id="headline" class="headline">
+      <span class="hl-left"><span data-t="heroA"></span> <span data-t="heroB"></span></span>
+      <span class="hl-right"><span data-t="heroC"></span> <span class="roll">(<span data-t="heroD"></span>)</span></span>
+    </h1>
+    <div class="hero-bottom">
+      <a class="plain" href="#demo"><i class="round"><svg class="down"><use href="#arrow"/></svg></i><span data-t="explore"></span></a>
+      <div class="stair"><p data-t="heroIntro"></p><p data-t="heroNext"></p><p data-t="heroEnd"></p></div>
+      <button class="plain tour"><i class="round"><svg><use href="#play"/></svg></i><span data-t="watch"></span><small>0:18</small></button>
+    </div>
+    <div class="inside">
+      <h2 data-t="inside"></h2>
+      <div class="stair"><p data-t="inside1"></p><p data-t="inside2"></p></div>
+      <a class="btn" href="#demo"><span data-t="tryDemo"></span><svg><use href="#arrow"/></svg></a>
+    </div>
+  </div>
+  <div id="inside" class="intro-anchor"></div>
+</section>
+<section id="demo" class="demo scroll-stage">
+  <div class="pinned container split">
+    <div class="demo-copy">
+      <h2 data-t="demoTitle" class="appear"></h2>
+      <p class="lead" data-t="demoText"></p>
+      <div class="pills niches" role="group" aria-label="Выбери нишу"></div>
+      <p class="note desktop" data-t="searchNote"></p>
+    </div>
+    <div class="app-demo">
+      <div class="mini">
+        <div class="mini-top"><span><img src="media/mark.svg" alt="" width="23" height="23"><b data-t="brand"></b></span><small data-t="demoLabel"></small></div>
+        <div class="mini-pages" aria-live="polite">
+          <div class="page">
+            <h3 data-t="searchTitle"></h3>
+            <video class="loop" data-media="city" muted loop playsinline preload="none" poster="media/city.png" aria-hidden="true"></video>
+            <dl><div><dt>Город</dt><dd data-t="city"></dd></div><div><dt>Ниша</dt><dd class="case-name"></dd></div><div><dt>Фильтр</dt><dd data-t="filter"></dd></div></dl>
+          </div>
+          <div class="page" hidden>
+            <h3 data-t="clientTitle"></h3>
+            <div class="customer"><small class="case-info"></small><strong class="customer-name"></strong>
+            <p data-t="noSite"></p><small data-t="check"></small></div>
+            <p class="check-text"></p>
+          </div>
+          <div class="page" hidden>
+            <h3 data-t="messageTitle"></h3>
+            <p class="pitch"></p><small>Пример сообщения после проверки</small>
+            <blockquote></blockquote>
+          </div>
+        </div>
+        <button class="btn advance"></button>
+      </div>
+      <div class="steps" role="group" aria-label="Этапы демо"></div>
+    </div>
+    <p class="note mobile" data-t="searchNote"></p>
+  </div>
+</section>
+<section class="course scroll-stage" id="course">
+  <div class="container pinned split">
+    <div class="fan" aria-hidden="true">
+      <img loading="lazy" src="media/03-client.png" alt=""><img loading="lazy" src="media/02-search.png" alt=""><img loading="lazy" src="media/01-home.png" alt=""><img loading="lazy" src="media/04-course.png" alt="">
+    </div>
+    <div class="syllabus">
+      <p class="eyebrow" data-t="courseNote"></p>
+      <h2 data-t="courseTitle" class="appear"></h2>
+      <div id="topics"></div>
+    </div>
+  </div>
+</section>
+<section class="week scroll-stage" id="week">
+  <div class="container pinned">
+    <div class="week-head"><h2 data-t="weekTitle" class="appear"></h2><p data-t="weekIntro"></p></div>
+    <div class="split">
+      <div class="day-list" role="group" aria-label="Дни марафона"></div>
+      <div class="day-story">
+        <div class="film"></div>
+        <div class="day-caption" aria-live="polite"><small></small><p></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="tools container split" id="tools">
+  <div><h2 data-t="toolsTitle" class="appear"></h2>
+    <p class="lead" data-t="toolsNote"></p>
+    <div class="pills toolkit" role="group" aria-label="Инструменты"></div>
+  </div>
+  <div class="tool-visual">
+    <div class="film"></div>
+    <p aria-live="polite"></p>
+  </div>
+</section>
+<section id="access" class="offer container">
+  <div class="compare">
+    <p data-t="compare"></p>
+    <h2 data-t="range" class="appear"></h2>
+  </div>
+  <div class="compare-side"><h3 data-t="compareLead"></h3><p class="lead" data-t="compareText"></p></div>
+  <div class="deal">
+    <video class="loop" muted playsinline loop preload="none" poster="media/knot.png" data-media="knot" aria-hidden="true"></video>
+    <div><h2 class="appear" data-t="once"></h2><p class="lead" data-t="payment"></p><a class="btn" data-cta="Offer"></a></div>
+  </div>
+</section>
+<section id="faq" class="container faq">
+  <div><h2 data-t="faq" class="appear"></h2><a class="plain" data-url="urlSupport"><i class="round"><svg><use href="#headset"/></svg></i><span data-t="support"></span></a></div>
+  <div class="questions"></div>
+</section>
+<footer id="contacts">
+  <div class="final">
+    <img src="media/family.png" loading="lazy" alt="" width="1672" height="941">
+    <h2 class="appear" data-t="finalTitle"></h2>
+    <p data-t="finalText"></p>
+    <a class="btn" data-cta="Footer"></a>
+  </div>
+  <div class="foot container">
+    <nav class="links" aria-label="Контакты"></nav>
+    <div class="giant" aria-hidden="true"><img width="220" height="220" src="media/mark.svg" alt=""><span data-t="brand"></span></div>
+    <div class="footnote"><span>© <span data-t="brand"></span></span><button class="motion-control"></button><a href="#top"><span data-t="back"></span> ↑</a></div>
+  </div>
+</footer>
+</main>
+<dialog id="video" aria-label="Обзор приложения">
+  <button class="close" aria-label="Закрыть"><svg><use href="#close"/></svg></button>
+  <video src="media/family-tour.mp4" controls muted playsinline preload="none" poster="media/family-tour.png" aria-label="Обзор разделов C&C Family"></video>
+</dialog>
+<dialog id="details" aria-labelledby="conditions">
+  <button class="close" aria-label="Закрыть"><svg><use href="#close"/></svg></button>
+  <img src="media/mark.svg" width="48" height="48" alt="">
+  <h2 data-t="once" id="conditions"></h2>
+  <p data-t="compareText"></p><p data-t="prompt"></p>
+  <a class="btn" data-url="urlSupport"><span data-t="support"></span><svg><use href="#arrow"/></svg></a>
+</dialog>
+<noscript>Для интерактивного просмотра C&C Family включи JavaScript.</noscript>
+</body></html>
